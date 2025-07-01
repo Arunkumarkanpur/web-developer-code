@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>selectors</title>
+    <!-- element selectors  -->
+    <style>
+            h1{
+                color: red;
+            }
+       /* class selector */
+        .ref{
+        color: yellow;background-color: pink;
+        }
+    /* id selector  */
+    #one{
+        color: green;background-color: aqua;
+    }
+
+    /* universal selector  */
+    *{
+        margin:0px;
+        padding: 0px;
+    }
+  /* pseudo selector  */
+a:visited{                  /*when we have visited*/
+    color: red;
+}
+a:link{                      /*which is not visited yet*/
+    color: green;
+}
+a:active{
+    background-color: rgb(3, 100, 184);
+}
+a:hover{                      /* for highlighted link */
+    background-color: rgb(144, 161, 171);
+}
+</style>
+
+
+</head>
+<body>
+<h1>Lorem ipsum dolor sit amet consectetur adipisicing elit. Velit, dolor odio sit quia, voluptates modi harum molestiae sapiente quaerat corporis alias.</h1>
+
+<div class="ref">hii i am arun kumar</div>
+<div id="one">hey all how are you</div>
+
+
+    <a href="https://www.google.com" target="blank">go to google</a>
+    <br>
+    <a href="https://www.facebook1.com" target="blank">go to facebook</a>
+    
+</body>
+</html>

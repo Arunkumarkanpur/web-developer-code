@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>forms</title>
+    <style>
+        .ref{
+            color: red;
+            background-color: aquamarine;
+            text-align: center;
+            font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+            text-decoration: underline;
+            text-decoration-color: blueviolet;
+            text-decoration-thickness: 6px;
+            border: 4px solid green;
+
+        }
+        div{
+            color: blue;
+            background-color: cyan;
+        }
+    </style>
+</head>
+<body>
+    <h1 class="ref">this is html form tutorial</h1>
+    <form action="post">
+        <div>
+        <label for="name">name</label>
+            <input type="text" name="myname"  placeholder="enter your name"
+        </div>
+        <br>
+        <div>
+        <!-- <label for="rol">rol</label> -->
+        
+        rol: <input type="text" name="my roll no." placeholder="enter you rol no">
+        </div>
+        <br>
+        <div>
+            email: <input type="email" name="my email" placeholder="ener your email">
+        </div>
+        <br>
+        <div>
+            date: <input type="date" name="my date">
+        </div>
+        <br>
+        <div>
+            bonus: <input type="number" name="my bonus" placeholder="enter your bonus:">
+        </div>
+        <br>
+        <div>
+            are you eligible: <input type="checkbox" name="myeligibility" checked> 
+        </div>
+        <br>
+        <div>
+        gender:<br>
+        male <input type="radio" name="mygender">
+        female <input type="radio" name="mygender">
+        other <input type="radio" name="mygender">
+    </div>
+        <br>
+        <div>
+            
+        write about yourself: <input type="mytext" cols="90" rows="50">
+        </div>
+        <br>
+        <div>
+        <label for="car">car</label>
+        <select name="mycar" id="car">
+        <option value="ind">indica</option>
+        <option value="swift">swift</option>
+        </select>
+        </div>
+        <br>
+        <div>
+            <input type="submit" name="submit now">
+            <br>
+            <input type="reset" name="reset now">
+        </div>
+    </form>
+
+
+
+
+<!-- second new form by sigma play list -->
+
+<h1>form - II</h1>
+<h3>form to apply for online coaching</h3>
+<form action="post">
+    <div>
+    <label for="username">inter your username</label>
+    <input type="text" name="username" placeholder="enter your name">
+    </div>
+    <div>
+        <label for="roll no.">enter your roll no. </label>
+    <input type="text" id="roll no." placeholder="enter your roll no.">
+    </div>
+    <br>
+    <div>
+        <label for="email">enter your email</label>
+        <input type="text" id="email" placeholder="enter your email">
+    </div>
+    <br>
+    <div>
+gender:<br>
+male <input type="radio" name="mygender">
+female <input type="radio" name="mygender">
+other <input type="radio" name="mygender">
+    </div>
+    <br>
+    <div>
+        <label for="my eligibility">you are eligibility</label>
+        <input type="checkbox" name="myeligibility">
+    </div>
+<br>
+<div>
+    write about yourself <input type="text" cols="20" row="5">
+</div>
+<br>
+<div>
+    
+        <label for="car">mycar</label>
+        <select name="my car">
+        <option value="ind">indica</option>
+        <option value="swift">swift</option>
+        </select>
+</div>
+<br>
+<div>
+    <input type="submit">
+    <input type="reset">
+    
+
+</div>
+</form>
+
+
+
+
+</body>
+</html>

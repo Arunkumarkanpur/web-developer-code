@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>form</title>
+
+    <style>
+        #forms{
+            height: 400px;
+            width: 300px;
+            background-color: #a09e9e;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            
+
+            
+        }
+        #main{
+            display: flex;
+            justify-content: center;
+        }
+
+        #imgg{
+            
+            border: 2px solid black;
+            border-radius: 100px;
+        }
+        #username{
+            margin-top: 5px;
+            height: 20px;
+            width: 250px;
+        }
+        #FullName{
+            margin-top: 5px;
+            height: 20px;
+            width: 250px;
+        }
+        #email{
+            margin-top: 5px;
+            height: 20px;
+            width: 250px;
+        }
+    </style>
+</head>
+<body>
+    <div id="main">
+    <div id="forms">
+        <form action="post">
+            <img id="imgg" src="logo.jpg" height="150px" width="150px" alt="">
+            <h2  style="font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; text-align: center; color: rgb(23, 125, 23);">Let's LogIn</h2>
+            <label for="username">Enter your UserName!</label>
+            <br>
+            <input type="text" id="username" name="username" placeholder="Enter your name">
+            <div>
+            <label for="FullName">Enter your FullName</label>
+            <br>
+            <input type="text" name="FullName" id="FullName" placeholder="Enter your FullName">
+            </div>
+            <div>
+            <label for="email">Enter your Email_Id</label>
+            <br>
+            <input type="text" name="email" id="email" placeholder="Enter your Email_Id">
+            </div>
+        </form>
+    </div>
+ </div>
+</body>
+</html>
